@@ -1,219 +1,153 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f4f1fa" />
-  <title>The Relationship Bible — Receive His love. Love others well.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Spectral:ital@1&display=swap" rel="stylesheet" />
-  <meta name="description" content="A Christ-centered app for Scripture, reflection and healthier relationships. Download The Relationship Bible on the App Store or Google Play." />
-  <link rel="canonical" href="https://therelationshipbible.app/" />
-  <link rel="icon" href="brand-logo.png" />
-  <link rel="apple-touch-icon" href="brand-logo.png" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://therelationshipbible.app/" />
-  <meta property="og:title" content="The Relationship Bible" />
-  <meta property="og:description" content="Receive His love. Love others well." />
-  <meta property="og:image" content="https://therelationshipbible.app/og.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="The Relationship Bible" />
-  <meta name="twitter:description" content="Receive His love. Love others well." />
-  <meta name="twitter:image" content="https://therelationshipbible.app/og.png" />
-  <link rel="stylesheet" href="site.css" />
-  <script src="site.js" type="module"></script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Relationship Bible: Receive His love. Love others well.</title>
+<meta name="description" content="Most of us want to love the people in our lives well, but trying harder on our own runs dry. A few minutes a day in Scripture, and one thing to do today. Free on iPhone and Android." />
+<link rel="icon" href="home/icon.png" />
+<link rel="apple-touch-icon" href="home/icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://therelationshipbible.app/" />
+<meta property="og:title" content="The Relationship Bible" />
+<meta property="og:description" content="Receive His love. Love others well." />
+<meta property="og:image" content="https://therelationshipbible.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="home.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
+  <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap">
-      <a class="brand" href="/"><img src="brand-logo.png" alt="" /><span>The Relationship Bible</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#peek">Screens</a>
-        <a href="#churches">Churches</a>
-      </nav>
-      <a class="btn btn-violet" href="#get">Get the app</a>
+      <a class="brand" href="/"><img src="home/icon.png" alt="" /><span>The Relationship Bible</span></a>
+      <nav aria-label="Main navigation"><a href="#how">How it works</a><a href="#inside">Inside the app</a><a href="#churches">Churches</a></nav>
+      <a class="btn btn-pine btn-sm" href="#get">Get the app</a>
     </div>
   </header>
 
   <main id="main">
+    <!-- Hero: the one-liner -->
     <section class="hero">
-      <div class="sun" aria-hidden="true"></div>
       <div class="wrap hero-grid">
-        <div class="hero-copy">
+        <div>
           <h1>Receive His love.<br /><span>Love others well.</span></h1>
-          <p class="tagline">Scripture for every relationship you have.</p>
-          <p class="lead">A short reflection each day, plans to read with the people you love, and a game that helps couples really know each other.</p>
-          <div class="stores" id="get">
-            <a class="btn btn-violet" href="https://apps.apple.com/us/app/the-relationship-bible/id6800895681" target="_blank" rel="noopener noreferrer"><img src="apple-store-icon.svg" alt="" /><span><small>Download on the</small>App Store</span></a>
-            <a class="btn btn-peach" href="https://play.google.com/store/apps/details?id=com.relationshipbible.app" target="_blank" rel="noopener noreferrer"><img src="google-play-store-icon.svg" alt="" /><span><small>Get it on</small>Google Play</span></a>
-          </div>
-        </div>
-        <div class="phones" aria-hidden="true">
-          <div class="bubble b1">Day 2 of 21 <i>●</i><small>21 days with Jesus</small></div>
-          <div class="bubble b2">Your turn ♥<small>Closer</small></div>
-          <div class="device d2"><img src="shots/closer.jpg" alt="" /></div>
-          <div class="device d3"><img src="shots/light-room.jpg" alt="" /></div>
-          <div class="device d1"><img src="shots/today.jpg" alt="" /></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="who">
-      <div class="wrap">
-        <p>Made for</p>
-        <span class="chip c1">Married</span>
-        <span class="chip c2">Dating</span>
-        <span class="chip c3">Single</span>
-        <span class="chip c4">Friends &amp; family</span>
-        <span class="chip c5">Your church</span>
-        <span class="chip c3">You and God</span>
-      </div>
-    </section>
-
-    <section class="features" id="features">
-      <div class="wrap">
-        <div class="head pop">
-          <h2>Little moments that grow real love.</h2>
-          <p class="tagline">A few minutes a day. Something you can actually do.</p>
-        </div>
-
-        <article class="sheet pop">
-          <div class="scene-side" style="background:#fdf3ea">
-            <img class="scene" src="scenes/sunday-morning.svg" alt="" />
-            <div class="device"><img src="shots/today.jpg" alt="The Home screen with today’s reflection" loading="lazy" /></div>
-          </div>
-          <div class="copy-side">
-            <span class="kicker">Every day</span>
-            <h3>Today’s Reflection</h3>
-            <p class="tagline">Five minutes with Jesus before the day gets loud.</p>
-            <p class="body">Each morning there’s one reflection waiting, picked for your season of life. Read it, sit with the Scripture, and tap Reflect when you want to talk it through.</p>
-            <ul class="points"><li>Matched to whether you’re single, dating or married</li><li>21 days with Jesus lights up as you go</li><li>A grace day each week, so a missed day isn’t a fail</li></ul>
-          </div>
-        </article>
-
-        <article class="sheet flip pop">
-          <div class="scene-side" style="background:#ece6ff">
-            <img class="scene" src="scenes/the-last-slice.svg" alt="" />
-            <div class="device"><img src="shots/closer.jpg" alt="The Closer game’s welcome screen" loading="lazy" /></div>
-          </div>
-          <div class="copy-side">
-            <span class="kicker">For couples</span>
-            <h3>Closer</h3>
-            <p class="tagline">A game for two, a card at a time.</p>
-            <p class="body">You both answer the same small question about yourself, then guess your person’s answer. Nothing shows until you’ve both played, then the two flip over together.</p>
-            <ul class="points"><li>For dating and married couples</li><li>Answers stay sealed until you’ve both played</li><li>Some cards end with a little “Now I get you”</li></ul>
-          </div>
-        </article>
-
-        <article class="sheet pop">
-          <div class="scene-side" style="background:#ddf3ff">
-            <img class="scene" src="scenes/the-best-compliment.svg" alt="" />
-            <div class="device"><img src="shots/home-plans.jpg" alt="Your plans and 21 days with Jesus on Home" loading="lazy" /></div>
-          </div>
-          <div class="copy-side">
-            <span class="kicker">Together</span>
-            <h3>Plans you read with your people</h3>
-            <p class="tagline">Same plan, everyone at their own pace.</p>
-            <p class="body">Start a plan and invite up to ten people with a link: your spouse, your small group, a friend. You’ll see who has read each day. What you write stays yours.</p>
-            <ul class="points"><li>Guided plans for building, strengthening and repairing</li><li>Invite with a link, no searching for people</li><li>Your notes are never shared</li></ul>
-          </div>
-        </article>
-
-        <article class="sheet flip pop">
-          <div class="scene-side" style="background:#fff1c9">
-            <img class="scene" src="scenes/one-tv-two-shows.svg" alt="" />
-            <div class="device"><img src="shots/swipe.jpg" alt="A Bible Swipe true-or-false card" loading="lazy" /></div>
-          </div>
-          <div class="copy-side">
-            <span class="kicker">Bible &amp; Play</span>
-            <h3>Read it. Then swipe it.</h3>
-            <p class="tagline">Ten true-or-false questions, about two minutes.</p>
-            <p class="body">Read the Bible in your translation, highlight and keep notes. Then see what stuck with today’s Bible Swipe: right for true, left for false.</p>
-            <ul class="points"><li>A fresh round every day</li><li>Categories from Old Testament to parables</li><li>Practice mode with no timer</li></ul>
-          </div>
-        </article>
-
-        <article class="sheet pop">
-          <div class="scene-side" style="background:#ffe3d3">
-            <img class="scene" src="scenes/rough-day.svg" alt="" />
-            <div class="device"><img src="shots/light-room.jpg" alt="The Light Room with Calm, Pray and Find strength" loading="lazy" /></div>
-          </div>
-          <div class="copy-side">
-            <span class="kicker">Hard days</span>
-            <h3>The Light Room</h3>
-            <p class="tagline">Take a minute, or stay a while.</p>
-            <p class="body">Tap the smiley on Home when the day is heavy. Breathe and be still, pray along, or find a Scripture and one small step for what you’re facing.</p>
-            <ul class="points"><li>Calm, Pray and Find strength</li><li>One minute or a few</li><li>Real people one tap away if you’re ever in danger</li></ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="peek" id="peek">
-      <div class="wrap head pop">
-        <h2>Have a look inside.</h2>
-        <p class="tagline">Real screens from the app.</p>
-      </div>
-      <div class="rail" data-rail>
-        <figure><div class="device"><img src="shots/today.jpg" alt="" loading="lazy" /></div><figcaption>Home<span>Today’s reflection</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/lesson.jpg" alt="" loading="lazy" /></div><figcaption>A reflection<span>Scripture, then understanding</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/smiley.jpg" alt="" loading="lazy" /></div><figcaption>The smiley<span>Make me smile, pray with me</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/living.jpg" alt="" loading="lazy" /></div><figcaption>Christian Living<span>Plans, journeys and topics</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/bible.jpg" alt="" loading="lazy" /></div><figcaption>The Bible<span>Read in your translation</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/play.jpg" alt="" loading="lazy" /></div><figcaption>Play<span>With God and with others</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/closer.jpg" alt="" loading="lazy" /></div><figcaption>Closer<span>A game for two</span></figcaption></figure>
-        <figure><div class="device"><img src="shots/light-room.jpg" alt="" loading="lazy" /></div><figcaption>The Light Room<span>For heavy days</span></figcaption></figure>
-      </div>
-      <p class="rail-hint">Drag or swipe to see more →</p>
-    </section>
-
-    <section class="churches" id="churches">
-      <div class="wrap">
-        <div class="church-card pop">
-          <div>
-            <h2>Bring your whole church along.</h2>
-            <p class="tagline">One journey, everyone in it.</p>
-            <p class="body">Verified churches build journeys from the app’s lessons and their own teaching, then share a code or QR code. Members type it in and they’re walking together.</p>
-            <a class="btn btn-white" href="https://churches.therelationshipbible.app/">Apply for church access →</a>
-          </div>
-          <div class="code" aria-hidden="true">
-            <small>Join a journey</small>
-            <b>KM427Q</b>
-            <div class="dots"><i></i><i></i><i></i></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="final-scene" aria-hidden="true"><img src="scenes/the-party.svg" alt="" /></div>
-      <div class="wrap">
-        <div class="final-card pop">
-          <h2>Start with one small step.</h2>
-          <p class="tagline">Today’s reflection is already waiting.</p>
+          <p class="lede">Most of us want to love the people in our lives well, but trying harder on our own runs dry. <b>A few minutes a day in Scripture, and one thing to do today.</b></p>
           <div class="stores">
-            <a class="btn btn-violet" href="https://apps.apple.com/us/app/the-relationship-bible/id6800895681" target="_blank" rel="noopener noreferrer"><img src="apple-store-icon.svg" alt="" /><span><small>Download on the</small>App Store</span></a>
-            <a class="btn btn-peach" href="https://play.google.com/store/apps/details?id=com.relationshipbible.app" target="_blank" rel="noopener noreferrer"><img src="google-play-store-icon.svg" alt="" /><span><small>Get it on</small>Google Play</span></a>
+            <a class="btn btn-store" href="https://apps.apple.com/us/app/the-relationship-bible/id6800895681" target="_blank" rel="noopener noreferrer"><img src="home/apple.svg" alt="" /><span><small>Download on the</small>App Store</span></a>
+            <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.relationshipbible.app" target="_blank" rel="noopener noreferrer"><img src="home/google-play.svg" alt="" /><span><small>Get it on</small>Google Play</span></a>
+          </div>
+          <a class="soft" href="/r/a-gentle-answer/">Not ready yet? Read a reflection first →</a>
+          <p class="made-for">Free. For married, dating, single, friends and family.</p>
+        </div>
+        <div class="phone"><img src="home/today.jpg" alt="The app's Today page with today's reflection" /></div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section class="problem">
+      <div class="wrap">
+        <div class="kicker" style="color:var(--cream)">Sound familiar?</div>
+        <h2>Love runs dry when you carry it on your own.</h2>
+        <p class="lead">You know how you want to love. Then the day gets loud.</p>
+        <div class="pains">
+          <div class="pain"><p>The same argument, again.</p></div>
+          <div class="pain"><p>Someone you love feels far away.</p></div>
+          <div class="pain"><p>A Bible you mean to open, still on the shelf.</p></div>
+        </div>
+        <p class="stakes">Left alone, it doesn’t stay still. <b>The same fights wear deeper. Distance grows quietly.</b> And time with God becomes something you keep meaning to get back to.</p>
+      </div>
+    </section>
+
+    <!-- Guide -->
+    <section class="guide">
+      <div class="wrap guide-grid">
+        <div>
+          <div class="kicker">You’re not the only one</div>
+          <h2>We know how heavy it is when someone you love feels far away.</h2>
+          <p class="verse">“We love because he first loved us.”<small>1 John 4:19</small></p>
+          <div class="proof">
+            <div><b data-count="reflections">244</b><span>reflections</span></div>
+            <div><b data-count="plans">49</b><span>guided plans</span></div>
+            <div><b>Free</b><span>on iPhone and Android</span></div>
           </div>
         </div>
+        <ul class="promises">
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e4e6fa"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#5a4fcf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Scripture first</b><span>Every reflection begins in God’s Word, then turns it into something you can do today.</span></div></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e4e6fa"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#5a4fcf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>For every relationship</b><span>With God, with yourself, and with the people around you.</span></div></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e4e6fa"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#5a4fcf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Never instead of your people</b><span>It points you to your church, and to verified counsellors when you need more.</span></div></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#e4e6fa"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="#5a4fcf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>What you write stays yours</b><span>Your notes and reflections are never shared.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Plan -->
+    <section class="plan" id="how">
+      <div class="wrap">
+        <div class="kicker">How it works</div>
+        <h2>Three steps. A few minutes.</h2>
+        <div class="steps">
+          <div class="step"><div class="n">1</div><h3>Download it free</h3><p>On iPhone or Android. Tell it your season of life.</p><div class="crop icon"><img src="home/icon.png" alt="" /></div></div>
+          <div class="step"><div class="n">2</div><h3>Read today’s reflection</h3><p>Five minutes with Jesus before the day gets loud.</p><div class="crop"><img src="home/reflection.jpg" alt="A reflection in the app" /></div></div>
+          <div class="step"><div class="n">3</div><h3>Do one thing today</h3><p>A small step for the people in front of you.</p><div class="crop"><img src="home/apply.jpg" alt="Do this today, in the app" /></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inside -->
+    <section id="inside">
+      <div class="wrap">
+        <div class="kicker">Inside the app</div>
+        <h2>Real screens, as they are today.</h2>
+        <div class="rail">
+          <figure><div class="phone"><img src="home/plan.jpg" alt="A plan day in the app: Pray Without Performing, with its Scripture passages" /></div><figcaption><b>Plans</b><span>Guided plans, alone or with up to ten people.</span></figcaption></figure>
+          <figure><div class="phone"><img src="home/living.jpg" alt="Christian Living in the app: find a plan, training journeys and topics" /></div><figcaption><b>Christian Living</b><span>Journeys and topics for every season.</span></figcaption></figure>
+          <figure><div class="phone"><img src="home/bible.jpg" alt="The Bible in the app, open at 1 Thessalonians 1" /></div><figcaption><b>The Bible</b><span>Read in your translation, highlight, keep notes.</span></figcaption></figure>
+          <figure><div class="phone"><img src="home/play.jpg" alt="Play in the app: today’s Bible Swipe and the Closer game for two" /></div><figcaption><b>Play</b><span>Bible Swipe with God, Closer with your person.</span></figcaption></figure>
+          <figure><div class="phone"><img src="home/light-room.jpg" alt="The Light Room in the app: Calm, Pray and Find strength" /></div><figcaption><b>The Light Room</b><span>For heavy days: breathe, pray, find strength.</span></figcaption></figure>
+        </div>
+        <p class="hint">Swipe to see more →</p>
+      </div>
+    </section>
+
+    <!-- Success -->
+    <section class="success">
+      <div class="wrap">
+        <div class="kicker">What changes</div>
+        <h2>From striving alone <span>to loved and loving.</span></h2>
+        <div class="wins"><span>Calmer conversations</span><span>Quicker repair</span><span>Real closeness</span><span>A daily rhythm with God</span></div>
+      </div>
+    </section>
+
+    <!-- Churches -->
+    <section class="church" id="churches">
+      <div class="wrap">
+        <div class="church-card">
+          <div><h2 style="font-size:clamp(24px,3.4vw,32px)">Bring your whole church along.</h2><p>Verified churches build journeys from the app’s lessons and their own teaching, then share a code. Everyone walks it together.</p></div>
+          <a class="btn btn-ink" href="https://churches.therelationshipbible.app/">Apply for church access →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="final" id="get">
+      <div class="wrap">
+        <h2>Start with today’s reflection.</h2>
+        <p class="lead">It’s already waiting.</p>
+        <div class="stores">
+          <a class="btn btn-store" href="https://apps.apple.com/us/app/the-relationship-bible/id6800895681" target="_blank" rel="noopener noreferrer"><img src="home/apple.svg" alt="" /><span><small>Download on the</small>App Store</span></a>
+          <a class="btn btn-store" href="https://play.google.com/store/apps/details?id=com.relationshipbible.app" target="_blank" rel="noopener noreferrer"><img src="home/google-play.svg" alt="" /><span><small>Get it on</small>Google Play</span></a>
+        </div>
+        <a class="soft" href="/r/a-gentle-answer/">Or read a reflection first →</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer>
     <div class="wrap">
-      <nav aria-label="Footer navigation">
-        <a href="privacy-policy.html">Privacy</a>
-        <a href="terms-of-service.html">Terms</a>
-        <a href="mailto:therelationshipbibleapp@gmail.com">Support</a>
-        <a href="https://churches.therelationshipbible.app/">For churches</a>
-      </nav>
+      <nav aria-label="Footer navigation"><a href="privacy-policy.html">Privacy</a><a href="terms-of-service.html">Terms</a><a href="mailto:therelationshipbibleapp@gmail.com">Support</a><a href="https://churches.therelationshipbible.app/">For churches</a></nav>
       <span>Made with care in Kampala, Uganda.</span>
     </div>
   </footer>
